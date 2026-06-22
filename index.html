@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>桃園高榮野生動物保護區（731號埤塘）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hero 幻燈片 -->
+<div class="slideshow-container">
+
+  <div class="slide fade">
+    <img src="1.jpeg" alt="埤塘景觀1">
+    <div class="caption">埤塘晨景</div>
+  </div>
+
+  <div class="slide fade">
+    <img src="2.jpeg" alt="埤塘景觀2">
+    <div class="caption">濕地生態</div>
+  </div>
+
+  <div class="slide fade">
+    <img src="3.jpeg" alt="埤塘景觀3">
+    <div class="caption">自然棲地</div>
+  </div>
+
+</div>
+
+<!-- 導覽列 -->
+<nav>
+  <ul>
+    <li><a href="index.html">首頁</a></li>
+    <li><a href="about.html">關於</a></li>
+    <li><a href="map.html">地圖</a></li>
+    <li><a href="history.html">歷史與文化</a></li>
+    <li><a href="ecology.html">生態調查</a></li>
+  </ul>
+</nav>
+
+<!-- 快速導覽 -->
+<section class="quick-links">
+  <h2>快速導覽</h2>
+  <div class="link-buttons">
+    <a href="about.html" class="btn">關於保護區</a>
+    <a href="map.html" class="btn">地圖位置</a>
+    <a href="history.html" class="btn">歷史與文化</a>
+    <a href="ecology.html" class="btn">生態調查</a>
+  </div>
+</section>
+
+<!-- 最新消息 -->
+<section class="news">
+  <h2>最新消息</h2>
+  <ul>
+    <li>📢 2026年暑期生態導覽活動即將開始，歡迎報名！</li>
+    <li>🌿 新增「濕地植物觀察課程」，適合親子參加。</li>
+    <li>📸 攝影比賽徵件中，主題：埤塘生態之美。</li>
+  </ul>
+</section>
+
+<!-- 頁尾 -->
+<footer>
+  <p>桃園高榮野生動物保護區（731號埤塘）生態觀察網站</p>
+</footer>
+
+<!-- 幻燈片 JS -->
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let slides = document.getElementsByClassName("slide");
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}
+  slides[slideIndex-1].style.display = "block";
+  setTimeout(showSlides, 4000); // 每4秒切換
+}
+</script>
+
+</body>
+</html>
